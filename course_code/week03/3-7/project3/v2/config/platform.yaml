@@ -1,6 +1,6 @@
 gateway:
-  base_url: https://api.deepseek.com
-  api_key_env: DEEPSEEK_API_KEY
+  base_url: https://ark.cn-beijing.volces.com/api/coding/v3
+  api_key_env: CODING_PLAN
   prompt_name: codebase.agent
   prompt_version: v1
 
